@@ -1,8 +1,7 @@
 # Rubik's Cube solver
 
 A fast, deterministic two-phase (Kociemba) solver for the 3×3 Rubik's Cube,
-written from scratch in a single file. Built for make.fun's
-“Build the best Rubik's Cube solver, 29 November 2026” bounty.
+written from scratch in a single file.
 
 ## Run
 
@@ -43,9 +42,9 @@ from any existing solver's code.
 
 ## Measured results
 
-On the bounty's practice set (10 scrambles of 16–18 moves, par 14–16) the
+On the practice set (10 scrambles of 16–18 moves, par 14–16) the
 solver finds 17–22 move solutions, mean 20.2, in about 19 s for the whole
-set on one CPU — roughly 636,000 of 1,000,000 by the bounty's scoring, above
+set on one CPU — roughly 636,000 of 1,000,000 by the scoring rubric, above
 the ~565,000 of the reference two-phase solver. On three freshly generated
 10-cube sets it solved 10/10 each, means 19.6–20.2, scores 634,000–659,000.
 
